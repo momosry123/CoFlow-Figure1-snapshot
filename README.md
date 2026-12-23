@@ -26,7 +26,7 @@ We sincerely apologize for any confusion this oversight has caused.
 
 The figure and data below come from a separate experiment with Qwen2.5-7B on Stanford Alpaca. The April 2026 data referenced above are not included in this repository.
 
-<img src="https://github.com/user-attachments/assets/f7685c1b-c6b3-4f8c-bcd5-65921a019cde" width="570" alt="Gradient analysis on Alpaca. The compatible group has the highest mean cosine similarity to reference B, followed by the high-loss and conflicting groups.">
+<img src="figure1.png" width="570" alt="Gradient analysis on Alpaca. The compatible group has the highest mean cosine similarity to reference B, followed by the high-loss and conflicting groups.">
 
 **Figure 1. Gradient compatibility on Alpaca.** The upper panel shows 288 selected examples from a joint t-SNE projection of 656 candidates. The lower panel shows each group's cosine similarity to the mean gradient direction of a separate reference set B. Dashed lines mark group means.
 
@@ -56,7 +56,7 @@ The measurements here address Figure 1 only. The percentages in the surrounding 
 
 The gray points show the 368 candidates outside the three highlighted groups. The plot uses the same coordinates as the figure above.
 
-<img src="https://github.com/user-attachments/assets/fc158ad6-f245-4ee4-803e-b8b12e25bb77" width="570" alt="All 656 candidates, including the 368 remaining examples in gray.">
+<img src="all_candidates.png" width="570" alt="All 656 candidates, including the 368 remaining examples in gray.">
 
 The [data table](samples.csv) contains all 980 measured examples. For each candidate it lists the group, alignment with A, score against B and both plot coordinates. [The plotting script](draw.py) checks group counts and mean scores before drawing the figure.
 
